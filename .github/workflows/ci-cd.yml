@@ -4,25 +4,25 @@ on:
   push:
     branches: [main]
 
-  permissions:
-    contents: read
+permissions:
+  contents: read
 
-  jobs:
-    build:
-      runs-on: ubuntu-latest
-      steps:
-        - name: Check out code
-          uses: actions/Checkout@v6
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out code
+        uses: actions/Checkout@v6
         
-        - name: log into Docker hub
-          uses: docker/login-action@v4
-          with:
-            username: ${{ secrets.DOCKER_USERNAME }}
-            password: ${{ secrets.DOCKER_TOKEN }}
+      - name: log into Docker hub
+        uses: docker/login-action@v4
+        with:
+          username: ${{ secrets.DOCKER_USERNAME }}
+          password: ${{ secrets.DOCKER_TOKEN }}
 
-        - name: Build and push image
-          uses: docker/build-push-action@v7
-          with:
-            context: .
-            push: true
-            tags: ${{ secrets.DOCKER_USERNAME }}/wisecow:${{ github.sha }}
+      - name: Build and push image
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          push: true
+          tags: ${{ secrets.DOCKER_USERNAME }}/wisecow:${{ github.sha }}
