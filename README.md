@@ -102,3 +102,23 @@ It needs:
 - **Service not reachable through `minikube service`:** the Service is `ClusterIP` and has no node port. Access goes through a port-forward.
 - **Port 4499:** the container, Service and HTTPS port-forward all use 4499.
 - **Local certificate:** mkcert certificates are trusted only on machines that have its local CA. Private keys are not committed.
+
+
+## Screenshots
+
+### CI/CD workflow
+![Workflow](screenshots/workflow.png)
+
+### Docker Hub image
+![Docker Hub](screenshots/dockerhub.png)
+
+### Pods and Service
+![Pods](screenshots/pods.png)
+
+### Ingress
+![Ingress](screenshots/ingress.png)
+
+### HTTPS on port 4499
+![HTTPS](screenshots/https.png)
+
+
