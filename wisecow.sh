@@ -19,7 +19,8 @@ handleRequest() {
 cat <<EOF > $RSPFILE
 HTTP/1.1 200
 
-<pre> Deployed by CI/CD - v2 `cowsay $mod`</pre>
+<pre> Deployed by CI/CD</pre>
+<pre>`cowsay $mod`</pre>
 EOF
 }
 
