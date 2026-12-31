@@ -42,7 +42,7 @@ If you use your own Docker Hub account, change the image name in `k8s/deployment
 
    ```bash
    minikube start
-   kubectl apply -f deployment.yaml -f service.yaml
+   kubectl apply -f k8s/deployment.yaml -f k8s/service.yaml
    kubectl rollout status deployment/wisecow
    ```
 
@@ -119,4 +119,4 @@ It needs:
 ![Ingress](screenshots/ingress.png)
 
 ### HTTPS on port 4499
-![HTTPS](screenshots/HTTP.png)
+![HTTPS](screenshots/HTTPS.png)
